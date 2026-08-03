@@ -1,17 +1,17 @@
 {
   "manifest_version": 3,
-  "name": "PauseSpeak",
+  "name": "PauseSpeak Platform",
   "version": "0.6.0",
   "description": "Video izlerken konuşma pratiği yapmaya yardımcı olan uzantı.",
   "action": {
     "default_popup": "popup.html",
-    "default_title": "PauseSpeak"
+    "default_title": "PauseSpeak Platform"
   },
-"host_permissions": [
-  "http://localhost:3000/*",
-  "http://127.0.0.1:3000/*",
-  "https://pausespeak.onrender.com/*"
-],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "http://127.0.0.1:3000/*",
+    "https://pausespeak.onrender.com/*"
+  ],
   "content_scripts": [
     {
       "matches": [
